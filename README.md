@@ -90,10 +90,3 @@ Test confusion matrix:
 | Gerçek 1 | 16 | 13 |
 
 Decision Tree, validation verisinde müşteri davranışlarındaki doğrusal olmayan eşikleri ve değişken etkileşimlerini diğer modellerden biraz daha iyi yakalamıştır. Test F1-score değerinin validation sonucundan düşük olması, sentetik veride de olsa modelin görülmemiş müşterilere genelleme performansının sınırlı kaldığını göstermektedir. Daha fazla veri, çapraz doğrulama ve kontrollü hiperparametre ayarlamasıyla sonuçlar geliştirilebilir.
-
-## Teslim
-
-Repository GitHub'a yüklendikten sonra bağlantı, aşağıdaki formatta e-posta ile gönderilmelidir:
-
-- Alıcı: `info@turkiyeyapayzekaakademisi.com`
-- Konu: `Makine Öğrenmesi Ara Ödev – Ad Soyad`
